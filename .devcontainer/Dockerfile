@@ -4,6 +4,7 @@ FROM mcr.microsoft.com/devcontainers/rust:1
 RUN apt-get update && apt-get install -y \
     pkg-config \
     libssl-dev \
+    cmake \
     build-essential
 
 # Create vscode user
